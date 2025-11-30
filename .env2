@@ -1,0 +1,54 @@
+datasource db{
+provider = "postegresql";
+url = env("DATABASE_URL=dpg-d474716uk2gs73ei3hi0-a");
+   }
+ {
+  "name": "api-eng-software",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test" "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords" [],
+  "author" "",
+  "license""ISC",
+  "dependencies": {
+    "@schema.prisma/client": "^6.19.0",
+    "cors""^2.8.5",
+    "dotenv" "^17.2.3",
+    "express" "^5.1.0",
+    "morgan""^1.10.1",
+    "mysql2""^3.15.3",
+    "pg" "^8.16.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10",
+    "prisma": "^6.19.0"
+  } 
+  
+ import express from "express";
+
+const app = express();
+const PORT = process.env.PORT || 3000;
+
+app.use(express.json());
+
+// rota de teste
+app.get("/", (req, res) => {
+  res.send("API funcionando!");
+});
+
+app.listen(PORT, () => {
+  console.log(`Servidor rodando na porta ${PORT}`);
+});
+
+
+
+
+
+
+
+}
+
+
